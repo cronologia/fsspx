@@ -6,7 +6,7 @@
     "language": "en",
     "layout": "river",
     "siteUrl": "https://cronologia.github.io/fsspx/",
-    "lastUpdated": "2026-07-30",
+    "lastUpdated": "2026-12-26",
     "threads": {
       "note": "These lanes are an editorial reading of this chronology, not a neutral index. They group events by the KIND of act — dealings with the Holy See, consecrations without pontifical mandate, internal divisions, the Society's own governance, the liturgical and doctrinal question, and how others received the Society — and deliberately not by whose account one follows: separate lanes for 'the Society's account' and 'Rome's account' would imply a parity the sources do not support. Most events belong to more than one lane; 30 June 1988 is at once a consecration, a rupture with Rome and the origin of a division. Each lane states what grounds it; what was considered and left out, and why, is recorded on issue #62.",
       "lanes": [
@@ -96,10 +96,12 @@
     },
     {
       "label": "Scale (self-reported, January 2026)",
-      "value": "733 priests, 264 seminarians, 5 seminaries (Écône, Dillwyn, Flavigny, Zaitzkofen, La Reja), 760 Mass centers in 77 countries. Lay-adherent estimates range from ~100,000 (independent estimates) to ~600,000 (SSPX's own figure).",
+      "value": "733 priests, 264 seminarians, 5 seminaries (Écône, Dillwyn, Flavigny, Zaitzkofen, La Reja), 798 Mass locations in 77 countries. Estimates of lay adherents range from ~100,000 (the blog Rorate Caeli) through 150,000–200,000 (The Guardian) to ~600,000 — a 2007 estimate by Cardinal Castrillón Hoyos that, according to Wikipedia, the SSPX cites as its own number.",
       "verified": false,
       "sources": [
-        "wikipedia-en"
+        "sspx-statistics-2025",
+        "wikipedia-en",
+        "america-2026"
       ]
     },
     {
@@ -112,11 +114,14 @@
     },
     {
       "label": "Canonical status",
-      "value": "Time-sensitive and contested: approved 1970–1975; canonically irregular from 1975, though repeatedly described by Vatican officials as not formally schismatic; since the 2 July 2026 DDF decree, the Holy See describes the Society's clergy as in schism — a decree the SSPX rejects as invalid.",
+      "value": "Time-sensitive and contested: approved 1970–1975; canonically irregular from 1975. Holy See voices differed on schism: a 1996 note held the whole movement schismatic, while Cardinal Castrillón Hoyos said in 2005 that 1988 was not “a formal schism”. A DDF explanatory note of 2 July 2026 says the Society's clergy are in schism, and a declaration of 1 December 2026, approved by Leo XIV, confirms it and rules petitions against it inadmissible. The SSPX rejects both.",
       "sources": [
-        "wikipedia-2026",
-        "ncr-2026",
-        "ewtn-2026"
+        "pclt-note-1996",
+        "wikipedia-dialogue",
+        "ddf-decree-2026",
+        "ddf-note-2026",
+        "gravis-vulneris-2026",
+        "fsspx-gravis-note-2026"
       ]
     }
   ],
@@ -271,7 +276,7 @@
       "dateVerified": true,
       "place": "Lille, France",
       "title": "Lefebvre's Lille sermon",
-      "text": "Weeks after his suspension a divinis, Lefebvre preaches in a hangar at the Lille sports palace to a crowd La Porte Latine puts at about 7,000. Of the reformed rites he says: “Le rite de la nouvelle messe est un rite bâtard. Les sacrements sont des sacrements bâtards” — ‘the rite of the new Mass is a bastard rite; the sacraments are bastard sacraments’ — and “Les prêtres qui sortent des séminaires sont des prêtres bâtards.” The epithet falls on the rite, the sacraments and the priests; the sermon does not call the Mass itself ‘bastard’, a distinction later paraphrases have not always kept.",
+      "text": "Weeks after his suspension a divinis, Lefebvre preaches in a hangar at the Lille sports palace to a crowd La Porte Latine puts at about 7,000. Of the reformed rites he says: “Le rite de la nouvelle messe est un rite bâtard. Les sacrements sont des sacrements bâtards” — ‘the rite of the new Mass is a bastard rite; the sacraments are bastard sacraments’ — and “Les prêtres qui sortent des séminaires sont des prêtres bâtards.” Later in the same sermon: “C'est cette volonté de dialogue avec les protestants qui nous a valu cette messe bâtarde, et ces rites bâtards” — ‘it is this will to dialogue with the Protestants that has brought us this bastard Mass, and these bastard rites’.",
       "figures": [
         "marcel-lefebvre"
       ],
@@ -319,15 +324,17 @@
     },
     {
       "year": 1978,
-      "date": "1978-11",
-      "dateVerified": false,
+      "date": "1978-11-18",
+      "dateVerified": true,
       "place": "Rome",
       "title": "Lefebvre meets John Paul II",
-      "text": "Shortly after the papal election, Lefebvre seeks regularization; talks continue intermittently through the 1980s.",
+      "text": "John Paul II receives Lefebvre on 18 November 1978, a month after his election, then calls in Cardinal Franjo Šeper, prefect of the Congregation for the Doctrine of the Faith. Larousse's yearbook and Lefebvre's own account give this date; Wikipedia's “sixty days after” the election would point to mid-December. Talks continue intermittently through the 1980s.",
       "figures": [
         "marcel-lefebvre"
       ],
       "sources": [
+        "larousse-1979-religion",
+        "sspxasia-apologia-ch29",
         "wikipedia-lefebvre"
       ],
       "threads": [
@@ -340,12 +347,32 @@
       "dateVerified": true,
       "place": "Buenos Aires / La Reja, Argentina",
       "title": "Latin American seminary founded",
-      "text": "The Seminario Nuestra Señora Corredentora is founded in the Buenos Aires priory and moves to La Reja in 1981 — the formation house for Latin America, including Brazil.",
+      "text": "By the seminary's own account, its first Year of Spirituality opened in the Society's house in Buenos Aires in March 1979 under Fr. Jean-Michel Faure; on 24 August 1980 Lefebvre announced the purchase of land at La Reja, and the first seminarians arrived there at the end of that year. The foundation stone was blessed on 16 August 1981. The Seminario Nuestra Señora Corredentora is the formation house for Latin America, including Brazil.",
+      "figures": [
+        "marcel-lefebvre"
+      ],
       "sources": [
+        "lareja-historia",
         "wikipedia-lareja"
       ],
       "threads": [
         "governance"
+      ],
+      "dateClaims": [
+        {
+          "year": 1978,
+          "by": "Wikipedia, as the year of establishment",
+          "sources": [
+            "wikipedia-lareja"
+          ]
+        },
+        {
+          "year": 1980,
+          "by": "the seminary's own history, from the announcement of 24 August 1980",
+          "sources": [
+            "lareja-historia"
+          ]
+        }
       ]
     },
     {
@@ -406,13 +433,15 @@
       "dateVerified": true,
       "place": "Rome",
       "title": "Protocol signed — and withdrawn",
-      "text": "Lefebvre and Cardinal Ratzinger sign a protocol of agreement on 5 May. On 6 May Lefebvre writes to Ratzinger announcing he will proceed with episcopal consecrations by 30 June (letter text published by SSPX Asia); 'Ecclesia Dei' treats his letter of 2 June 1988 as the definitive refusal.",
+      "text": "Lefebvre and Cardinal Ratzinger sign a protocol of agreement on 5 May. On 6 May Lefebvre writes to Ratzinger announcing he will proceed with episcopal consecrations by 30 June (letter text published by SSPX Asia). On 2 June he writes to John Paul II that “we shall give ourselves the means to carry on the work which Providence has entrusted to us”; the Pope answers on 9 June that the letter appears “to reject all that was agreed on in the previous conversations”. 'Ecclesia Dei' records a formal canonical warning of 17 June.",
       "figures": [
         "marcel-lefebvre"
       ],
       "sources": [
         "wikipedia-en",
         "sspxasia-1988-letter",
+        "sspxasia-1988-06-02",
+        "sspxasia-1988-06-09",
         "ecclesia-dei"
       ],
       "threads": [
@@ -458,8 +487,8 @@
         "alfonso-de-galarreta"
       ],
       "sources": [
-        "wikipedia-en",
-        "ecclesia-dei"
+        "sspxasia-1988-decree",
+        "wikipedia-en"
       ],
       "threads": [
         "rome-relations",
@@ -592,13 +621,14 @@
       "dateVerified": true,
       "place": "Rome",
       "title": "Explanatory note on adherence to the Lefebvre movement",
-      "text": "The Pontifical Council for the Interpretation of Legislative Texts issues an explanatory note on the excommunication for schism incurred by those who adhere to Archbishop Lefebvre's movement. It requires for formal adherence both an internal element — “a free and informed agreement with the substance of the schism… which puts such an option above obedience to the Pope” — and an external one, “the most manifest sign of which will be the exclusive participation in Lefebvrian ‘ecclesial’ acts, without taking part in the acts of the Catholic Church”; it adds that “an occasional participation in liturgical acts or the activity of the Lefebvrian movement, done without making one's own the attitude of doctrinal and disciplinary disunion of such a movement, does not suffice”, such cases being judged individually. The Dicastery for the Doctrine of the Faith cites the note as still in force in 2026.",
+      "text": "The Pontifical Council for the Interpretation of Legislative Texts issues an explanatory note on the excommunication for schism incurred by those who adhere to Archbishop Lefebvre's movement. It states that, as long as communion is not re-established, “the whole Lefebvrian movement is to be held schismatic”, and that for its deacons and priests “there seems no doubt” that their ministry shows formal adherence. It requires for formal adherence both an internal element — “a free and informed agreement with the substance of the schism… which puts such an option above obedience to the Pope” — and an external one, “the most manifest sign of which will be the exclusive participation in Lefebvrian ‘ecclesial’ acts, without taking part in the acts of the Catholic Church”; it adds that “an occasional participation in liturgical acts or the activity of the Lefebvrian movement, done without making one's own the attitude of doctrinal and disciplinary disunion of such a movement, does not suffice”, such cases being judged individually. The Dicastery for the Doctrine of the Faith cites the note as still in force in 2026.",
       "figures": [
         "marcel-lefebvre"
       ],
       "sources": [
         "pclt-note-1996",
-        "onepeterfive-ddf-statement-2026"
+        "onepeterfive-ddf-statement-2026",
+        "ddf-note-2026"
       ],
       "threads": [
         "rome-relations"
@@ -606,13 +636,17 @@
     },
     {
       "year": 2000,
-      "date": "2000-08",
-      "dateVerified": false,
+      "date": "2000-08-08",
+      "dateVerified": true,
       "place": "Rome",
       "title": "Jubilee pilgrimage to Rome",
-      "text": "Over 5,000 SSPX pilgrims visit the major basilicas; Cardinal Castrillón Hoyos opens contacts, reportedly offering a personal prelature or apostolic administration.",
+      "text": "On 8–10 August the SSPX makes a Jubilee pilgrimage to Rome; its Asian district counts more than 5,100 pilgrims, who pass through the Holy Door of St Peter's. Cardinal Castrillón Hoyos approaches the Society's bishops during the pilgrimage and, by Bishop Fellay's account, says the Pope is ready to grant a personal prelature or an apostolic administration.",
+      "figures": [
+        "bernard-fellay"
+      ],
       "sources": [
-        "wikipedia-en"
+        "sspxasia-2000-pilgrimage",
+        "wikipedia-dialogue"
       ],
       "threads": [
         "rome-relations"
@@ -666,7 +700,8 @@
         "alfonso-de-galarreta"
       ],
       "sources": [
-        "decree-2009"
+        "decree-2009",
+        "benedict-letter-2009"
       ],
       "threads": [
         "rome-relations"
@@ -1072,14 +1107,18 @@
       "dateVerified": true,
       "place": "Rome",
       "title": "DDF warning",
-      "text": "Cardinal Víctor Manuel Fernández formally warns that the planned consecrations would constitute 'a schismatic act' entailing excommunication; Pope Leo XIV follows with personal appeals in June.",
+      "text": "Cardinal Víctor Manuel Fernández formally warns that the planned consecrations will constitute 'a schismatic act', and that formal adherence to the schism entails excommunication. Pope Leo XIV appeals in person in June, last in a letter to Pagliarani dated 29 June: “please turn back!” The act, he writes, would deprive the faithful “of the licit and, in some cases, even valid reception of the Sacraments”.",
       "sources": [
-        "wikipedia-2026",
-        "america-2026"
+        "ddf-statement-may-2026",
+        "leo-xiv-letter-2026",
+        "wikipedia-2026"
       ],
       "threads": [
         "rome-relations",
         "consecrations"
+      ],
+      "figures": [
+        "davide-pagliarani"
       ]
     },
     {
@@ -1088,7 +1127,7 @@
       "dateVerified": true,
       "place": "Écône",
       "title": "The 2026 Écône consecrations",
-      "text": "Bishops de Galarreta and Fellay consecrate four new bishops — Pascal Schreiber, Michael Goldade, Michel Poinsinet de Sivry and Marc Hanappier — without papal mandate. The Society's own figure, relayed by Wikipedia, is some 15,000 faithful together with about 1,300 priests and religious; press estimates circulated at higher numbers and are not reconciled here.",
+      "text": "Bishops de Galarreta and Fellay consecrate four new bishops — Pascal Schreiber, Michael Goldade, Michel Poinsinet de Sivry and Marc Hanappier — without papal mandate. Wikipedia gives an estimated 15,000 faithful and 1,300 priests and religious; America reported some 17,000 people. The figures are not reconciled here.",
       "figures": [
         "bernard-fellay",
         "alfonso-de-galarreta"
@@ -1107,14 +1146,16 @@
       "dateVerified": true,
       "place": "Rome",
       "title": "New excommunications declared",
-      "text": "A DDF decree declares the six bishops involved excommunicated latae sententiae, describes SSPX clergy as being in schism, and revokes the 2015–2017 confession and marriage provisions; the SSPX rejects the decree as 'objectively unjust and invalid'. Press summaries differ on how the decree treats priests and laity — each reading is attributed.",
+      "text": "A DDF decree declares the six bishops involved excommunicated latae sententiae and warns clergy and laity not to adhere to “the schism of the Priestly Fraternity of Saint Pius X”, on pain of the same penalty. A separate explanatory note of the same day goes further: it says the Society's sacred ministers “are in schism”, that lay people who formally adhere on the terms of the 1996 note are schismatic and excommunicated, that the ministers administer the sacraments illicitly, and that penance and marriage before them are “invalid”. In a letter to Leo XIV released on 3 July, Pagliarani calls the sanctions 'objectively unjust and invalid'.",
       "figures": [
         "bernard-fellay",
-        "alfonso-de-galarreta"
+        "alfonso-de-galarreta",
+        "davide-pagliarani"
       ],
       "sources": [
+        "ddf-decree-2026",
+        "ddf-note-2026",
         "ncr-2026",
-        "pillar-2026",
         "ewtn-2026"
       ],
       "threads": [
@@ -1128,13 +1169,30 @@
       "dateVerified": true,
       "place": "Menzingen / Rome",
       "title": "SSPX files canonical recourse",
-      "text": "A General House communiqué dated 13 July announces that on 11 July the Society submitted a preliminary recourse to the DDF against the 2 July decree, per cann. 1734 ff. of the Code of Canon Law; the SSPX states that the recourse suspends the decree's execution under can. 1353 — the Society's own characterization, with no Holy See response reported as of 19 July 2026.",
+      "text": "A General House communiqué dated 13 July announces that on 11 July the Society submitted a preliminary recourse to the DDF against the 2 July decree, per cann. 1734 ff. of the Code of Canon Law; the SSPX states that the recourse suspends the decree's execution under can. 1353 — the Society's own characterization. On 13 October the General House says the further steps required by canon law have been taken. The Holy See's answer comes on 1 December.",
       "sources": [
         "fsspx-news-recourse",
-        "pillar-recourse"
+        "pillar-recourse",
+        "advaticanum-appeal-2026"
       ],
       "threads": [
         "rome-relations"
+      ]
+    },
+    {
+      "year": 2026,
+      "date": "2026-12-01",
+      "dateVerified": true,
+      "place": "Rome",
+      "title": "'Gravis vulneris' closes the appeal",
+      "text": "The DDF publishes the declaration 'Gravis vulneris', approved by Leo XIV in forma specifica on 25 November. It confirms the July decree and note, calls any challenge to them “unequivocally unfounded” and any petition against them “inadmissible”, and denies that a state of necessity existed. It holds that anyone who formally adheres to the Society is schismatic, while calling the judgment on lay people and religious “more complex”. Of Francis's provisions of 2015, 2016 and 2017 it says they “cannot be considered to remain in force”. In a note dated 3 December the Society's General House answers that its appeal is refused on the very ground it contests — “we are thus denied the possibility of defending ourselves because we are already condemned” — and maintains that the state of necessity remains.",
+      "sources": [
+        "gravis-vulneris-2026",
+        "fsspx-gravis-note-2026"
+      ],
+      "threads": [
+        "rome-relations",
+        "consecrations"
       ]
     }
   ],
@@ -1313,6 +1371,7 @@
       "dates": "b. 1955",
       "country": "USA / Peru / Vatican",
       "sources": [
+        "leo-xiv-letter-2026",
         "wikipedia-2026",
         "america-2026"
       ]
@@ -1325,7 +1384,7 @@
       "sources": [
         "wikipedia-2026",
         "america-2026",
-        "pillar-2026"
+        "ddf-decree-2026"
       ]
     },
     {
@@ -1482,7 +1541,7 @@
               "status": "1988 excommunication declared, remitted 2009; new excommunication declared 2026 as co-consecrator (SSPX disputes it)",
               "sources": [
                 "wikipedia-en",
-                "pillar-2026"
+                "ddf-decree-2026"
               ]
             },
             {
@@ -1519,7 +1578,7 @@
                   "status": "excommunication declared by the DDF, 2 July 2026 (SSPX disputes it)",
                   "sources": [
                     "wikipedia-2026",
-                    "pillar-2026"
+                    "ddf-decree-2026"
                   ]
                 },
                 {
@@ -1528,7 +1587,7 @@
                   "status": "excommunication declared by the DDF, 2 July 2026 (SSPX disputes it)",
                   "sources": [
                     "wikipedia-2026",
-                    "pillar-2026"
+                    "ddf-decree-2026"
                   ]
                 },
                 {
@@ -1537,7 +1596,7 @@
                   "status": "excommunication declared by the DDF, 2 July 2026 (SSPX disputes it)",
                   "sources": [
                     "wikipedia-2026",
-                    "pillar-2026"
+                    "ddf-decree-2026"
                   ]
                 },
                 {
@@ -1546,7 +1605,7 @@
                   "status": "excommunication declared by the DDF, 2 July 2026 (SSPX disputes it)",
                   "sources": [
                     "wikipedia-2026",
-                    "pillar-2026"
+                    "ddf-decree-2026"
                   ]
                 }
               ]
@@ -1796,12 +1855,15 @@
       {
         "label": "Rupture",
         "year": 2026,
-        "note": "1 July 2026: de Galarreta and Fellay consecrate four bishops without papal mandate. 2 July: a DDF decree declares the six bishops excommunicated and describes SSPX clergy as in schism — a decree the SSPX rejects as 'objectively unjust and invalid' and against which it filed canonical recourse on 11 July 2026.",
+        "note": "1 July 2026: de Galarreta and Fellay consecrate four bishops without papal mandate. 2 July: a DDF decree declares the six bishops excommunicated, and an accompanying note says SSPX clergy are in schism — sanctions the SSPX rejects as 'objectively unjust and invalid' and against which it filed canonical recourse on 11 July. 1 December: the DDF, with Leo XIV's approval, rules any petition against the July texts inadmissible; the SSPX answers that it is denied a defence.",
         "sources": [
           "wikipedia-2026",
-          "ncr-2026",
+          "ddf-decree-2026",
+          "ddf-note-2026",
           "ewtn-2026",
-          "fsspx-news-recourse"
+          "fsspx-news-recourse",
+          "gravis-vulneris-2026",
+          "fsspx-gravis-note-2026"
         ]
       }
     ]
@@ -1834,14 +1896,18 @@
       },
       {
         "title": "Canonical status must be dated",
-        "text": "1970–1975: approved ([[pia-unio|pia unio]]). 1975–2026: [[canonical-irregularity|canonically irregular]] — 'no canonical status' in Benedict XVI's 2009 wording — but repeatedly described by Vatican officials as not formally [[schism|schismatic]], with confession and marriage provisions granted 2015–2017. Since 2 July 2026: a [[cdf-ddf|DDF]] decree declares the consecrations schismatic, the six bishops excommunicated and the clergy in schism, and revokes those provisions; the SSPX disputes the decree's validity, and on 11 July 2026 filed a preliminary canonical recourse against it (cann. 1734 ff.), claiming suspensive effect under can. 1353 — the Society's own claim, with no Holy See response reported as of 19 July 2026. Each characterization is attributed to its author.",
+        "text": "1970–1975: approved ([[pia-unio|pia unio]]). 1975–2026: [[canonical-irregularity|canonically irregular]] — 'no canonical status' in the words of Benedict XVI's letter of 10 March 2009. On [[schism]] the Holy See did not speak with one voice: the 1996 explanatory note says “the whole Lefebvrian movement is to be held schismatic”, while Cardinal Castrillón Hoyos, president of the Ecclesia Dei Commission, said in a 2005 interview that the 1988 separation was not “a formal schism”. Confession and marriage provisions were granted 2015–2017. 2 July 2026: a [[cdf-ddf|DDF]] decree declares the six bishops excommunicated and warns others not to adhere to the schism; a separate explanatory note says the Society's ministers are in schism and that penance and marriage before them are invalid. The SSPX rejects this and filed a preliminary canonical recourse on 11 July (cann. 1734 ff.), claiming suspensive effect under can. 1353. 1 December 2026: the declaration 'Gravis vulneris', approved by Leo XIV, calls any challenge unfounded and any petition inadmissible, and says the 2015–2017 provisions cannot be considered to remain in force; the Society answers that it is denied a defence. Each characterization is attributed to its author.",
         "sources": [
-          "decree-2009",
-          "wikipedia-2026",
-          "ncr-2026",
+          "benedict-letter-2009",
+          "pclt-note-1996",
+          "wikipedia-dialogue",
+          "ddf-decree-2026",
+          "ddf-note-2026",
+          "gravis-vulneris-2026",
           "ewtn-2026",
           "fsspx-news-recourse",
-          "pillar-recourse"
+          "pillar-recourse",
+          "fsspx-gravis-note-2026"
         ]
       },
       {
@@ -2082,13 +2148,6 @@
       "title": "Vatican declares SSPX bishops, priests schismatic; says lay faithful risk excommunication",
       "url": "https://www.ncronline.org/vatican-declares-sspx-bishops-priests-schismatic-says-lay-faithful-risk-excommunication",
       "publisher": "National Catholic Reporter",
-      "type": "news"
-    },
-    {
-      "id": "pillar-2026",
-      "title": "Vatican confirms six SSPX bishops excommunicated",
-      "url": "https://www.pillarcatholic.com/p/vatican-confirms-six-sspx-bishops",
-      "publisher": "The Pillar",
       "type": "news"
     },
     {
@@ -2638,6 +2697,135 @@
       "url": "https://www.homelie.biz/",
       "publisher": "Praedicatho / homelie.biz — a personal blog kept by a diocesan priest since 2006. SELF-PUBLISHED: an attributed claim from an individual, not an institutional or scholarly source. Preserved in cronologia/archive as webcaptures/lefebvre-homelie-affiliations-maconniques.html",
       "type": "web"
+    },
+    {
+      "id": "ddf-decree-2026",
+      "title": "Decree of the Dicastery for the Doctrine of the Faith, 2 July 2026 (Prot. N. 99/2009; Italian)",
+      "url": "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20260702_decreto-scomunica-fsspx_it.html",
+      "publisher": "Holy See (vatican.va)",
+      "type": "official",
+      "official": true
+    },
+    {
+      "id": "ddf-note-2026",
+      "title": "Explanatory note of the Dicastery for the Doctrine of the Faith, 2 July 2026 (Prot. N. 99/2009; Italian)",
+      "url": "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20260702_nota-esplicativa-fsspx_it.html",
+      "publisher": "Holy See (vatican.va)",
+      "type": "official",
+      "official": true
+    },
+    {
+      "id": "ddf-statement-may-2026",
+      "title": "Statement of Cardinal Víctor Manuel Fernández, 13 May 2026",
+      "url": "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20260513_dichiarazione-fernandez-fsspx_en.html",
+      "publisher": "Holy See (vatican.va)",
+      "type": "official",
+      "official": true
+    },
+    {
+      "id": "leo-xiv-letter-2026",
+      "title": "Leo XIV, Letter to the Superior General of the Priestly Fraternity of Saint Pius X, 29 June 2026",
+      "url": "https://www.vatican.va/content/leo-xiv/en/letters/2026/documents/20260629-lettera-fraternita-sanpiox.html",
+      "publisher": "Holy See (vatican.va)",
+      "type": "official",
+      "official": true
+    },
+    {
+      "id": "gravis-vulneris-2026",
+      "title": "Declaration “Gravis vulneris” of the Dicastery for the Doctrine of the Faith, 1 December 2026",
+      "url": "https://www.vatican.va/content/romancuria/en/dicasteri/dicastero-dottrina-fede/documenti/ddf_20261125_gravis-vulneris.html",
+      "publisher": "Holy See (vatican.va)",
+      "type": "official",
+      "official": true
+    },
+    {
+      "id": "fsspx-gravis-note-2026",
+      "title": "Note from the General House on “Gravis vulneris” (3 December 2026)",
+      "url": "https://fsspx.news/en/news/note-general-house-gravis-vulneris-62435",
+      "publisher": "FSSPX.News",
+      "publisherNote": "official news organ",
+      "type": "official",
+      "official": true
+    },
+    {
+      "id": "advaticanum-appeal-2026",
+      "title": "SSPX confirms further canonical steps in appeal against excommunications (13 October 2026)",
+      "url": "https://advaticanum.com/article/sspx-confirms-further-canonical-steps-in-appeal-against-excommunications/",
+      "publisher": "AdVaticanum",
+      "type": "news"
+    },
+    {
+      "id": "benedict-letter-2009",
+      "title": "Benedict XVI, Letter to the Bishops concerning the remission of the excommunication of the four bishops, 10 March 2009",
+      "url": "https://www.vatican.va/content/benedict-xvi/en/letters/2009/documents/hf_ben-xvi_let_20090310_remissione-scomunica.html",
+      "publisher": "Holy See (vatican.va)",
+      "type": "official",
+      "official": true
+    },
+    {
+      "id": "sspxasia-1988-06-02",
+      "title": "Letter of Archbishop Lefebvre to John Paul II, 2 June 1988 (full text)",
+      "url": "https://sspxasia.com/Documents/Archbishop-Lefebvre/Archbishop_Lefebvre_and_the_Vatican/Part_I/1988-06-02.htm",
+      "publisher": "SSPX Asia",
+      "publisherNote": "SSPX-affiliated archive — sympathetic; primary text",
+      "type": "archive"
+    },
+    {
+      "id": "sspxasia-1988-06-09",
+      "title": "Letter of John Paul II to Archbishop Lefebvre, 9 June 1988 (full text)",
+      "url": "https://sspxasia.com/Documents/Archbishop-Lefebvre/Archbishop_Lefebvre_and_the_Vatican/Part_I/1988-06-09.htm",
+      "publisher": "SSPX Asia",
+      "publisherNote": "SSPX-affiliated archive — sympathetic; primary text",
+      "type": "archive"
+    },
+    {
+      "id": "sspxasia-1988-decree",
+      "title": "Decree of the Congregation for Bishops, 1 July 1988 (full text, with the publisher’s own comment)",
+      "url": "https://sspxasia.com/Documents/Archbishop-Lefebvre/Archbishop_Lefebvre_and_the_Vatican/Part_I/1988-07-01.htm",
+      "publisher": "SSPX Asia",
+      "publisherNote": "SSPX-affiliated archive — sympathetic; primary text",
+      "type": "archive"
+    },
+    {
+      "id": "larousse-1979-religion",
+      "title": "La vie religieuse — Journal de l’année 1979",
+      "url": "https://www.larousse.fr/archives/journaux_annee/1979/316/la_vie_religieuse",
+      "publisher": "Larousse",
+      "type": "encyclopedia"
+    },
+    {
+      "id": "sspxasia-apologia-ch29",
+      "title": "Michael Davies, Apologia pro Marcel Lefebvre, vol. 2, ch. 29",
+      "url": "https://sspxasia.com/Documents/Archbishop-Lefebvre/Apologia/Vol_two/Chapter_29.htm",
+      "publisher": "SSPX Asia",
+      "publisherNote": "sympathetic to Lefebvre; prints his own account of the audience",
+      "type": "archive"
+    },
+    {
+      "id": "lareja-historia",
+      "title": "Nuestra historia — Seminario Nuestra Señora Corredentora",
+      "url": "https://lareja.fsspx.org/es/nuestra-historia",
+      "publisher": "Seminario Nuestra Señora Corredentora (FSSPX)",
+      "publisherNote": "the seminary’s own history",
+      "type": "official",
+      "official": true
+    },
+    {
+      "id": "sspxasia-2000-pilgrimage",
+      "title": "Editorial — Newsletter of the District of Asia, July–August 2000",
+      "url": "https://sspxasia.com/Newsletters/2000/July-Aug/Editorial.htm",
+      "publisher": "SSPX Asia",
+      "publisherNote": "the Society’s own account of its pilgrimage",
+      "type": "archive"
+    },
+    {
+      "id": "sspx-statistics-2025",
+      "title": "SSPX Statistics 2025 (as of 1 November 2025)",
+      "url": "https://fsspx.news/en/news/sspx-statistics-2025",
+      "publisher": "FSSPX.News",
+      "publisherNote": "official news organ",
+      "type": "official",
+      "official": true
     }
   ]
 }
