@@ -170,21 +170,23 @@ test('open verification flags render visibly, and the empty case keeps its hedge
   const base = siteBase(data.meta);
   const ui = UI.en;
 
-  // Lefebvre: single-source record + one unverified event date.
+  // Lefebvre: single-source record.
   const lefebvre = figurePages(data).find((p) => p.id === 'marcel-lefebvre');
   const lf = figurePageFlags(lefebvre, ui);
   assert.ok(lf.some((f) => f.kind === 'single-source'), 'single-source notice missing');
-  assert.ok(lf.some((f) => f.kind === 'event-date'), 'unverified event date not flagged');
   const html = renderFigurePage(lefebvre, data, archives(), { lang: 'en', base });
   assert.match(html, /class="figure-flag figure-flag-single-source"/);
   assert.ok(html.includes(ui.figureFlagSingleSource), 'single-source text not rendered');
-  assert.ok(html.includes('Lefebvre meets John Paul II'), 'the flagged event is not named');
 
-  // Castro Mayer: an explicit datesVerified:false on the record.
+  // Castro Mayer: an explicit datesVerified:false on the record + one unverified event date.
   const cm = figurePages(data).find((p) => p.id === 'antonio-de-castro-mayer');
   assert.ok(figurePageFlags(cm, ui).some((f) => f.kind === 'dates'), 'datesVerified flag missing');
+  const cmEvent = figurePageFlags(cm, ui).find((f) => f.kind === 'event-date');
+  assert.ok(cmEvent, 'unverified event date not flagged');
   const cmHtml = renderFigurePage(cm, data, archives(), { lang: 'en', base });
   assert.match(cmHtml, /class="figure-flag figure-flag-dates"/);
+  assert.match(cmHtml, /class="figure-flag figure-flag-event-date"/);
+  assert.ok(cmHtml.includes('Campos priests reconcile with Rome'), 'the flagged event is not named');
 
   // A page with nothing flagged still renders the panel, hedged.
   const clean = figurePages(data).find((p) => figurePageFlags(p, ui).length === 0);

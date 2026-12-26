@@ -1,6 +1,6 @@
 {
   "generatedBy": "scripts/archive-refs.js",
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-26",
   "snapshots": {
     "http://chiesaepostconcilio.blogspot.com/2020/09/lesperienza-della-tradizione-o-la.html": {
       "refId": "chiesaepostconcilio-citati-2020",
@@ -13,6 +13,12 @@
       "archiveUrl": "https://web.archive.org/web/20260214024350/http://www.religioperennis.org/documents/stoddart/On_Rama_Coomaraswamy-by_Stoddart_and_de_Azevedo.pdf",
       "timestamp": "20260214024350",
       "checkedAt": "2026-07-25"
+    },
+    "https://advaticanum.com/article/sspx-confirms-further-canonical-steps-in-appeal-against-excommunications/": {
+      "refId": "advaticanum-appeal-2026",
+      "archiveUrl": "https://web.archive.org/web/20261015190828/https://advaticanum.com/article/sspx-confirms-further-canonical-steps-in-appeal-against-excommunications/",
+      "timestamp": "20261015190828",
+      "checkedAt": "2026-12-26"
     },
     "https://en-academic.com/dic.nsf/enwiki/548402": {
       "refId": "en-academic-rama",
@@ -146,11 +152,23 @@
       "timestamp": "20261207191653",
       "checkedAt": "2026-12-07"
     },
+    "https://fsspx.news/en/news/note-general-house-gravis-vulneris-62435": {
+      "refId": "fsspx-gravis-note-2026",
+      "archiveUrl": "https://web.archive.org/web/20261208195142/https://fsspx.news/en/news/note-general-house-gravis-vulneris-62435",
+      "timestamp": "20261208195142",
+      "checkedAt": "2026-12-26"
+    },
     "https://fsspx.news/en/news/sspx-brazil-becomes-autonomous-house-16213": {
       "refId": "fsspx-news-brazil",
       "archiveUrl": "https://web.archive.org/web/20261130191745/https://fsspx.news/en/news/sspx-brazil-becomes-autonomous-house-16213",
       "timestamp": "20261130191745",
       "checkedAt": "2026-11-30"
+    },
+    "https://fsspx.news/en/news/sspx-statistics-2025": {
+      "refId": "sspx-statistics-2025",
+      "archiveUrl": "https://web.archive.org/web/20261221144442/https://fsspx.news/en/news/sspx-statistics-2025",
+      "timestamp": "20261221144442",
+      "checkedAt": "2026-12-26"
     },
     "https://fsspx.org": {
       "refId": "fsspx-org",
@@ -199,6 +217,12 @@
       "archiveUrl": "https://web.archive.org/web/20261123181635/https://laportelatine.org/formation/mgr-lefebvre/sermons-historiques/lille-29-aout-1976",
       "timestamp": "20261123181635",
       "checkedAt": "2026-11-23"
+    },
+    "https://lareja.fsspx.org/es/nuestra-historia": {
+      "refId": "lareja-historia",
+      "archiveUrl": "https://web.archive.org/web/20231207025414/https://lareja.fsspx.org/es/nuestra-historia",
+      "timestamp": "20231207025414",
+      "checkedAt": "2026-12-26"
     },
     "https://magnuslundberg.net/2016/04/30/chronological-outline-of-the-palmarian-church/": {
       "refId": "lundberg-palmar",
@@ -266,11 +290,41 @@
       "timestamp": "20261123181742",
       "checkedAt": "2026-11-23"
     },
+    "https://sspxasia.com/Documents/Archbishop-Lefebvre/Apologia/Vol_two/Chapter_29.htm": {
+      "refId": "sspxasia-apologia-ch29",
+      "archiveUrl": "https://web.archive.org/web/20251016053902/http://www.sspxasia.com/Documents/Archbishop-Lefebvre/Apologia/Vol_two/Chapter_29.htm",
+      "timestamp": "20251016053902",
+      "checkedAt": "2026-12-26"
+    },
     "https://sspxasia.com/Documents/Archbishop-Lefebvre/Archbishop_Lefebvre_and_the_Vatican/Part_I/1988-05-06.htm": {
       "refId": "sspxasia-1988-letter",
       "archiveUrl": "https://web.archive.org/web/20260719220459/https://www.sspxasia.com/Documents/Archbishop-Lefebvre/Archbishop_Lefebvre_and_the_Vatican/Part_I/1988-05-06.htm",
       "timestamp": "20260719220459",
       "checkedAt": "2026-07-25"
+    },
+    "https://sspxasia.com/Documents/Archbishop-Lefebvre/Archbishop_Lefebvre_and_the_Vatican/Part_I/1988-06-02.htm": {
+      "refId": "sspxasia-1988-06-02",
+      "archiveUrl": "https://web.archive.org/web/20251016055247/http://www.sspxasia.com/Documents/Archbishop-Lefebvre/Archbishop_Lefebvre_and_the_Vatican/Part_I/1988-06-02.htm",
+      "timestamp": "20251016055247",
+      "checkedAt": "2026-12-26"
+    },
+    "https://sspxasia.com/Documents/Archbishop-Lefebvre/Archbishop_Lefebvre_and_the_Vatican/Part_I/1988-06-09.htm": {
+      "refId": "sspxasia-1988-06-09",
+      "archiveUrl": "https://web.archive.org/web/20251016055248/http://www.sspxasia.com/Documents/Archbishop-Lefebvre/Archbishop_Lefebvre_and_the_Vatican/Part_I/1988-06-09.htm",
+      "timestamp": "20251016055248",
+      "checkedAt": "2026-12-26"
+    },
+    "https://sspxasia.com/Documents/Archbishop-Lefebvre/Archbishop_Lefebvre_and_the_Vatican/Part_I/1988-07-01.htm": {
+      "refId": "sspxasia-1988-decree",
+      "archiveUrl": "https://web.archive.org/web/20251114132240/https://www.sspxasia.com/Documents/Archbishop-Lefebvre/Archbishop_Lefebvre_and_the_Vatican/Part_I/1988-07-01.htm",
+      "timestamp": "20251114132240",
+      "checkedAt": "2026-12-26"
+    },
+    "https://sspxasia.com/Newsletters/2000/July-Aug/Editorial.htm": {
+      "refId": "sspxasia-2000-pilgrimage",
+      "archiveUrl": "https://web.archive.org/web/20260221010924/http://www.sspxasia.com/Newsletters/2000/July-Aug/Editorial.htm",
+      "timestamp": "20260221010924",
+      "checkedAt": "2026-12-26"
     },
     "https://stas.org/en/news/saying-good-bye-our-alma-mater-7546": {
       "refId": "stas-seminary-history",
@@ -428,6 +482,12 @@
       "timestamp": "20260720204413",
       "checkedAt": "2026-07-25"
     },
+    "https://www.vatican.va/content/benedict-xvi/en/letters/2009/documents/hf_ben-xvi_let_20090310_remissione-scomunica.html": {
+      "refId": "benedict-letter-2009",
+      "archiveUrl": "https://web.archive.org/web/20261223051517/https://www.vatican.va/content/benedict-xvi/en/letters/2009/documents/hf_ben-xvi_let_20090310_remissione-scomunica.html",
+      "timestamp": "20261223051517",
+      "checkedAt": "2026-12-26"
+    },
     "https://www.vatican.va/content/benedict-xvi/en/motu_proprio/documents/hf_ben-xvi_motu-proprio_20070707_summorum-pontificum.html": {
       "refId": "summorum-pontificum",
       "archiveUrl": "https://web.archive.org/web/20261130190817/https://www.vatican.va/content/benedict-xvi/en/motu_proprio/documents/hf_ben-xvi_motu-proprio_20070707_summorum-pontificum.html",
@@ -452,17 +512,47 @@
       "timestamp": "20261202204832",
       "checkedAt": "2026-12-07"
     },
+    "https://www.vatican.va/content/leo-xiv/en/letters/2026/documents/20260629-lettera-fraternita-sanpiox.html": {
+      "refId": "leo-xiv-letter-2026",
+      "archiveUrl": "https://web.archive.org/web/20261223051517/https://www.vatican.va/content/leo-xiv/en/letters/2026/documents/20260629-lettera-fraternita-sanpiox.html",
+      "timestamp": "20261223051517",
+      "checkedAt": "2026-12-26"
+    },
     "https://www.vatican.va/content/paul-vi/it/audiences/1969/documents/hf_p-vi_aud_19691119.html": {
       "refId": "vatican-audience-19691119",
       "archiveUrl": "https://web.archive.org/web/20261123181604/https://www.vatican.va/content/paul-vi/it/audiences/1969/documents/hf_p-vi_aud_19691119.html",
       "timestamp": "20261123181604",
       "checkedAt": "2026-11-30"
     },
+    "https://www.vatican.va/content/romancuria/en/dicasteri/dicastero-dottrina-fede/documenti/ddf_20261125_gravis-vulneris.html": {
+      "refId": "gravis-vulneris-2026",
+      "archiveUrl": "https://web.archive.org/web/20261213015659/https://www.vatican.va/content/romancuria/en/dicasteri/dicastero-dottrina-fede/documenti/ddf_20261125_gravis-vulneris.html",
+      "timestamp": "20261213015659",
+      "checkedAt": "2026-12-26"
+    },
     "https://www.vatican.va/roman_curia/congregations/cbishops/documents/rc_con_cbishops_doc_20090121_remissione-scomunica_en.html": {
       "refId": "decree-2009",
       "archiveUrl": "https://web.archive.org/web/20261207191257/https://www.vatican.va/roman_curia/congregations/cbishops/documents/rc_con_cbishops_doc_20090121_remissione-scomunica_en.html",
       "timestamp": "20261207191257",
       "checkedAt": "2026-12-07"
+    },
+    "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20260513_dichiarazione-fernandez-fsspx_en.html": {
+      "refId": "ddf-statement-may-2026",
+      "archiveUrl": "https://web.archive.org/web/20261223083032/https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20260513_dichiarazione-fernandez-fsspx_en.html",
+      "timestamp": "20261223083032",
+      "checkedAt": "2026-12-26"
+    },
+    "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20260702_decreto-scomunica-fsspx_it.html": {
+      "refId": "ddf-decree-2026",
+      "archiveUrl": "https://web.archive.org/web/20261203165405/https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20260702_decreto-scomunica-fsspx_it.html",
+      "timestamp": "20261203165405",
+      "checkedAt": "2026-12-26"
+    },
+    "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20260702_nota-esplicativa-fsspx_it.html": {
+      "refId": "ddf-note-2026",
+      "archiveUrl": "https://web.archive.org/web/20261221004421/https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20260702_nota-esplicativa-fsspx_it.html",
+      "timestamp": "20261221004421",
+      "checkedAt": "2026-12-26"
     },
     "https://www.vatican.va/roman_curia/pontifical_commissions/ecclsdei/documents/rc_com_ecclsdei_doc_20170327_lettera-presuli_en.html": {
       "refId": "ecclesia-dei-marriages",

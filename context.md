@@ -43,13 +43,19 @@ society of the traditionalist Catholic movement.
   bishops at Écône without papal mandate, despite warnings from the Dicastery
   for the Doctrine of the Faith and appeals from Pope Leo XIV; on **2 July
   2026** a DDF decree declared the six bishops involved excommunicated *latae
-  sententiae*, described the Society's clergy as being in schism, and revoked
-  the 2015–2017 confession and marriage provisions. The SSPX rejects the
-  decree as "objectively unjust and invalid". Both positions are attributed.
-- **Status today:** until July 2026, canonically **irregular but repeatedly
-  described by Vatican officials as not formally schismatic**; since the
-  2 July 2026 decree, the Holy See describes the Society's clergy as in
-  schism, which the Society disputes. The Society reports presence in ~77
+  sententiae* and warned others not to adhere to the schism. A separate
+  explanatory note of the same day (not the decree) says the Society's clergy
+  are in schism and that penance and marriage before them are invalid. The SSPX
+  rejects the sanctions as "objectively unjust and invalid" and appealed; on
+  **1 December 2026** the declaration *Gravis vulneris*, approved by Leo XIV,
+  ruled petitions inadmissible and said the 2015–2017 provisions cannot be
+  considered to remain in force. Both positions are attributed.
+- **Status today:** canonically **irregular** from 1975. On schism, Holy See
+  voices differed before 2026: the 1996 note held the whole movement
+  schismatic, while Cardinal Castrillón Hoyos said in 2005 that 1988 was not
+  "a formal schism". Since the 2 July 2026 note, confirmed on 1 December, the
+  Holy See holds the Society's clergy to be in schism, which the Society
+  disputes. The Society reports presence in ~77
   countries, with a significant Brazilian presence (Casa Autônoma do Brasil
   since 2017; Portuguese-language site `fsspx.com.br`).
 
@@ -154,8 +160,9 @@ cannot capture) is tracked in GitHub issues.
 - **"Excommunicated" needs a date qualifier.** The 1988 excommunications
   applied to the six bishops involved (not to every SSPX priest or faithful)
   and were lifted in 2009; a new set of excommunications was declared on
-  2 July 2026 for the six bishops involved in the 2026 consecrations, with
-  press summaries differing on how the decree treats priests and laity.
+  2 July 2026 for the six bishops involved in the 2026 consecrations. The
+  separate explanatory note, not the decree, extends the penalty to the
+  Society's clergy and to lay people who formally adhere.
   Statements about status must be dated and attributed.
 - **Catholic traditionalism ≠ the Traditionalist School.** The Guénon–Schuon
   perennialists (sibling repos `tariqa` and `perennialism`) and Evola's
