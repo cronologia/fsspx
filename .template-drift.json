@@ -15,7 +15,7 @@
     },
     "renderPage": {
       "reason": "stylesheet path by route depth; page order: Divisions leads, spine/storylines/divisions open the page, genealogy after the chronology (fsspx#28)",
-      "base": "ad7f7a46fe89"
+      "base": "4ba34932b541"
     },
     "main": {
       "reason": "writes the per-figure pages and adds their routes to the sitemap (ADR-0003)",
