@@ -127,6 +127,7 @@
   ],
   "events": [
     {
+      "id": "paul-vi-presents-the-new-order-of-mass",
       "year": 1969,
       "date": "1969-11-19",
       "dateVerified": true,
@@ -141,6 +142,7 @@
       ]
     },
     {
+      "id": "founding-of-the-sspx",
       "year": 1970,
       "date": "1970-11-01",
       "dateVerified": true,
@@ -159,6 +161,7 @@
       ]
     },
     {
+      "id": "econe-seminary-opens",
       "year": 1971,
       "date": "1971",
       "dateVerified": true,
@@ -173,6 +176,7 @@
       ]
     },
     {
+      "id": "canonical-visitation",
       "year": 1974,
       "date": "1974-11-11/13",
       "dateVerified": true,
@@ -187,6 +191,7 @@
       ]
     },
     {
+      "id": "lefebvres-declaration",
       "year": 1974,
       "date": "1974-11-21",
       "dateVerified": true,
@@ -206,6 +211,7 @@
       ]
     },
     {
+      "id": "approval-withdrawn",
       "year": 1975,
       "date": "1975-05-06",
       "dateVerified": true,
@@ -220,6 +226,7 @@
       ]
     },
     {
+      "id": "palmar-consecrations-an-econe-personnel-link",
       "year": 1976,
       "date": "1976-01-11",
       "dateVerified": true,
@@ -237,6 +244,7 @@
       ]
     },
     {
+      "id": "hot-summer-ordinations",
       "year": 1976,
       "date": "1976-06-29",
       "dateVerified": true,
@@ -254,6 +262,7 @@
       ]
     },
     {
+      "id": "suspension-a-divinis",
       "year": 1976,
       "date": "1976-07-22",
       "dateVerified": true,
@@ -271,6 +280,7 @@
       ]
     },
     {
+      "id": "lefebvres-lille-sermon",
       "year": 1976,
       "date": "1976-08-29",
       "dateVerified": true,
@@ -288,6 +298,7 @@
       ]
     },
     {
+      "id": "paul-vi-receives-lefebvre-at-castel-gandolfo",
       "year": 1976,
       "date": "1976-09-11",
       "dateVerified": true,
@@ -305,6 +316,7 @@
       ]
     },
     {
+      "id": "guerard-des-lauriers-dismissed-from-econe",
       "year": 1977,
       "date": "1977",
       "dateVerified": true,
@@ -323,6 +335,7 @@
       ]
     },
     {
+      "id": "lefebvre-meets-john-paul-ii",
       "year": 1978,
       "date": "1978-11-18",
       "dateVerified": true,
@@ -342,6 +355,7 @@
       ]
     },
     {
+      "id": "latin-american-seminary-founded",
       "year": 1980,
       "date": "1980",
       "dateVerified": true,
@@ -376,6 +390,7 @@
       ]
     },
     {
+      "id": "schmidberger-succeeds-lefebvre",
       "year": 1982,
       "date": "1982",
       "dateVerified": true,
@@ -393,6 +408,7 @@
       ]
     },
     {
+      "id": "nine-leave-sspv-founded",
       "year": 1983,
       "date": "1983",
       "dateVerified": true,
@@ -410,6 +426,7 @@
       ]
     },
     {
+      "id": "consecrations-announced",
       "year": 1987,
       "date": "1987-06",
       "dateVerified": true,
@@ -428,6 +445,7 @@
       ]
     },
     {
+      "id": "protocol-signed-and-withdrawn",
       "year": 1988,
       "date": "1988-05-05",
       "dateVerified": true,
@@ -450,6 +468,7 @@
       ]
     },
     {
+      "id": "econe-consecrations",
       "year": 1988,
       "date": "1988-06-30",
       "dateVerified": true,
@@ -472,6 +491,7 @@
       ]
     },
     {
+      "id": "excommunications-declared",
       "year": 1988,
       "date": "1988-07-01",
       "dateVerified": true,
@@ -496,6 +516,7 @@
       ]
     },
     {
+      "id": "ecclesia-dei",
       "year": 1988,
       "date": "1988-07-02",
       "dateVerified": true,
@@ -511,6 +532,7 @@
       ]
     },
     {
+      "id": "fssp-founded",
       "year": 1988,
       "date": "1988-07-18",
       "dateVerified": true,
@@ -525,6 +547,7 @@
       ]
     },
     {
+      "id": "campos-priests-form-the-priestly-union-of-saint",
       "year": 1988,
       "date": "1988-08-15",
       "dateVerified": true,
@@ -542,6 +565,7 @@
       ]
     },
     {
+      "id": "death-of-marcel-lefebvre",
       "year": 1991,
       "date": "1991-03-25",
       "dateVerified": true,
@@ -559,6 +583,7 @@
       ]
     },
     {
+      "id": "death-of-antonio-de-castro-mayer",
       "year": 1991,
       "date": "1991-04-25",
       "dateVerified": true,
@@ -577,6 +602,7 @@
       ]
     },
     {
+      "id": "rangel-consecrated-for-the-campos-union",
       "year": 1991,
       "date": "1991-07-28",
       "dateVerified": true,
@@ -599,6 +625,7 @@
       ]
     },
     {
+      "id": "fellay-elected-superior-general",
       "year": 1994,
       "date": "1994",
       "dateVerified": true,
@@ -616,6 +643,7 @@
       ]
     },
     {
+      "id": "explanatory-note-on-adherence-to-the-lefebvre",
       "year": 1996,
       "date": "1996-08-24",
       "dateVerified": true,
@@ -635,6 +663,7 @@
       ]
     },
     {
+      "id": "jubilee-pilgrimage-to-rome",
       "year": 2000,
       "date": "2000-08-08",
       "dateVerified": true,
@@ -653,6 +682,7 @@
       ]
     },
     {
+      "id": "campos-priests-reconcile-with-rome",
       "year": 2002,
       "date": "2002-01-18",
       "dateVerified": false,
@@ -672,6 +702,7 @@
       ]
     },
     {
+      "id": "summorum-pontificum",
       "year": 2007,
       "date": "2007-07-07",
       "dateVerified": true,
@@ -687,6 +718,7 @@
       ]
     },
     {
+      "id": "1988-excommunications-remitted",
       "year": 2009,
       "date": "2009-01-21",
       "dateVerified": true,
@@ -708,6 +740,7 @@
       ]
     },
     {
+      "id": "williamson-affair",
       "year": 2009,
       "date": "2009-01",
       "dateVerified": true,
@@ -726,6 +759,7 @@
       ]
     },
     {
+      "id": "doctrinal-talks-begin",
       "year": 2009,
       "date": "2009-10",
       "dateVerified": false,
@@ -741,6 +775,7 @@
       ]
     },
     {
+      "id": "williamson-expelled",
       "year": 2012,
       "date": "2012-10-04",
       "dateVerified": true,
@@ -759,6 +794,7 @@
       ]
     },
     {
+      "id": "resistance-consecration-in-brazil",
       "year": 2015,
       "date": "2015-03-19",
       "dateVerified": true,
@@ -778,6 +814,7 @@
       ]
     },
     {
+      "id": "second-resistance-consecration-in-brazil",
       "year": 2016,
       "date": "2016-03-19",
       "dateVerified": true,
@@ -796,6 +833,7 @@
       ]
     },
     {
+      "id": "zendejas-consecrated-for-the-resistance",
       "year": 2017,
       "date": "2017-05-11",
       "dateVerified": true,
@@ -814,6 +852,7 @@
       ]
     },
     {
+      "id": "later-resistance-consecrations",
       "year": 2022,
       "date": "2022",
       "dateVerified": true,
@@ -832,6 +871,7 @@
       ]
     },
     {
+      "id": "confession-faculties-for-the-jubilee",
       "year": 2015,
       "date": "2015-09-01",
       "dateVerified": false,
@@ -846,6 +886,7 @@
       ]
     },
     {
+      "id": "faculties-extended-indefinitely",
       "year": 2016,
       "date": "2016-11-20",
       "dateVerified": true,
@@ -860,6 +901,7 @@
       ]
     },
     {
+      "id": "casa-autonoma-do-brasil",
       "year": 2017,
       "date": "2017-03-19",
       "dateVerified": false,
@@ -875,6 +917,7 @@
       ]
     },
     {
+      "id": "marriage-provisions",
       "year": 2017,
       "date": "2017-03-27",
       "dateVerified": true,
@@ -889,6 +932,7 @@
       ]
     },
     {
+      "id": "pagliarani-elected-superior-general",
       "year": 2018,
       "date": "2018-07-11",
       "dateVerified": true,
@@ -907,6 +951,7 @@
       ]
     },
     {
+      "id": "pagliarani-meets-cardinal-ladaria-at-the-cdf",
       "year": 2018,
       "date": "2018-11-22",
       "dateVerified": true,
@@ -924,6 +969,7 @@
       ]
     },
     {
+      "id": "don-angelo-citati-leaves-the-sspx-for-the-fssp",
       "year": 2020,
       "date": "2020-09-09",
       "dateVerified": true,
@@ -939,6 +985,7 @@
       ]
     },
     {
+      "id": "traditionis-custodes",
       "year": 2021,
       "date": "2021-07-16",
       "dateVerified": true,
@@ -954,6 +1001,7 @@
       ]
     },
     {
+      "id": "death-of-vitus-huonder-at-an-sspx-institute",
       "year": 2024,
       "date": "2024-04-03",
       "dateVerified": true,
@@ -969,6 +1017,7 @@
       ]
     },
     {
+      "id": "death-of-tissier-de-mallerais",
       "year": 2024,
       "date": "2024-10-08",
       "dateVerified": true,
@@ -988,6 +1037,7 @@
       ]
     },
     {
+      "id": "death-of-richard-williamson",
       "year": 2025,
       "date": "2025-01-29",
       "dateVerified": true,
@@ -1006,6 +1056,7 @@
       ]
     },
     {
+      "id": "election-of-leo-xiv",
       "year": 2025,
       "date": "2025-05-08",
       "dateVerified": true,
@@ -1020,6 +1071,7 @@
       ]
     },
     {
+      "id": "jubilee-year-pilgrimage",
       "year": 2025,
       "date": "2025-08",
       "dateVerified": false,
@@ -1034,6 +1086,7 @@
       ]
     },
     {
+      "id": "leo-xiv-accepts-rifans-resignation",
       "year": 2025,
       "date": "2025-11-22",
       "dateVerified": true,
@@ -1051,6 +1104,7 @@
       ]
     },
     {
+      "id": "new-consecrations-announced",
       "year": 2026,
       "date": "2026-02-02",
       "dateVerified": true,
@@ -1070,6 +1124,7 @@
       ]
     },
     {
+      "id": "pagliarani-meets-cardinal-fernandez-at-the-ddf",
       "year": 2026,
       "date": "2026-02-12",
       "dateVerified": true,
@@ -1087,6 +1142,7 @@
       ]
     },
     {
+      "id": "bishop-schneider-appeals-to-leo-xiv-over",
       "year": 2026,
       "date": "2026-02-24",
       "dateVerified": true,
@@ -1102,6 +1158,7 @@
       ]
     },
     {
+      "id": "ddf-warning",
       "year": 2026,
       "date": "2026-05-13",
       "dateVerified": true,
@@ -1122,6 +1179,7 @@
       ]
     },
     {
+      "id": "2026-econe-consecrations",
       "year": 2026,
       "date": "2026-07-01",
       "dateVerified": true,
@@ -1141,6 +1199,7 @@
       ]
     },
     {
+      "id": "new-excommunications-declared",
       "year": 2026,
       "date": "2026-07-02",
       "dateVerified": true,
@@ -1164,6 +1223,7 @@
       ]
     },
     {
+      "id": "sspx-files-canonical-recourse",
       "year": 2026,
       "date": "2026-07-13",
       "dateVerified": true,
@@ -1180,6 +1240,7 @@
       ]
     },
     {
+      "id": "gravis-vulneris-closes-the-appeal",
       "year": 2026,
       "date": "2026-12-01",
       "dateVerified": true,
@@ -1967,6 +2028,7 @@
     ]
   },
   "chronologySpine": {},
+  "sourcing": {},
   "references": [
     {
       "id": "wikipedia-en",

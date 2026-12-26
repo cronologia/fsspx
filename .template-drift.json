@@ -11,11 +11,11 @@
     },
     "renderFigureCard": {
       "reason": "the card links to its figure page when the figure has an id (ADR-0003)",
-      "base": "9b95d2cecd4a"
+      "base": "7630c41c473d"
     },
     "renderPage": {
       "reason": "stylesheet path by route depth; page order: Divisions leads, spine/storylines/divisions open the page, genealogy after the chronology (fsspx#28)",
-      "base": "4ba34932b541"
+      "base": "fde8750944c2"
     },
     "main": {
       "reason": "writes the per-figure pages and adds their routes to the sitemap (ADR-0003)",
